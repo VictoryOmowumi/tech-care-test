@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-manrope: 'Manrope', sans-serif;
+  /* Brand Colors */
+  --color-primary: #01F0D0;
+  --color-primary-light: #D8FCF7;
+  --color-dark-navy: #072635;
+  --color-purple-main: #705AAA;
+  --color-gray-text: #707070;
+  --color-bg-light: #F6F6F6;
+  
+  --unnamed-705aaa: #705AAA;
+  --unnamed-cbc8d4: #CBC8D4;
+  --unnamed-0bd984: #0BD984;
+}
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+/* custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E3E4E6;
+}
+::-webkit-scrollbar-thumb {  
+  background-color: #072635;
+  border-radius: 3px;
+  border: 2px solid #072635;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-primary);
+}
+
+
+@layer components {
+ 
+  .text-card-title {    
+    @apply font-manrope text-[24px] font-extrabold leading-8.25 tracking-normal text-dark-navy;
+  }
+
+  .text-inner-card-title {
+    @apply font-manrope text-[18px] font-bold leading-6 tracking-normal text-dark-navy capitalize;
+  }
+
+  .text-body-emphasized {
+    @apply font-manrope text-[14px] font-bold leading-4.75 tracking-normal text-dark-navy;
+  }
+
+  .text-body-secondary {
+    @apply font-manrope text-[14px] font-normal leading-4.75 tracking-normal text-gray-text;
+  }
+
+  .text-body-regular {
+    @apply font-manrope text-[14px] font-normal leading-4.75 tracking-normal text-dark-navy;
+  }
+  
+  .btn-primary {
+    @apply bg-primary hover:bg-[#0bd984] text-dark-navy font-bold py-3 px-6 rounded-full transition-colors;
+  }
+
+  .card-container {
+    @apply bg-white rounded-2xl p-5 shadow-sm;
+  }
+
+  .nav-item-active {
+    @apply bg-primary rounded-full px-4 py-2 flex items-center gap-2 font-bold text-dark-navy;
+  }
+  body {
+    @apply bg-[#F6F7F8] font-manrope;
+  }
+}
